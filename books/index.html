@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Книги Semaku</title>
+<meta name="description" content="Три книги автора Semaku: «Незавершённое знакомство», «Кровавый небожитель», «На грани между гением и безумием». PDF для чтения и скачивания.">
+<meta property="og:title" content="Книги Semaku">
+<meta property="og:description" content="Три книги автора Semaku в PDF: читать и скачивать бесплатно.">
+<meta property="og:image" content="c_znak_front.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap">
+<style>
+  :root {
+    --bg: #eceef2;
+    --card: #ffffff;
+    --ink: #14161b;
+    --muted: #5b6272;
+    --line: #d5d9e1;
+    --accent: #7a1f30;
+    --accent-ink: #ffffff;
+    --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+    --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1116; --card: #171a21; --ink: #eceef3; --muted: #9aa1b2;
+      --line: #2a2f3a; --accent: #e47a8b; --accent-ink: #1a0c10;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: var(--font-body); font-size: 15px; line-height: 1.55;
+    padding: 40px max(16px, env(safe-area-inset-right, 0px)) 56px max(16px, env(safe-area-inset-left, 0px));
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; }
+  header { margin-bottom: 32px; }
+  header .author {
+    font-family: var(--font-display); font-weight: 600;
+    font-size: clamp(2.2rem, 6vw, 3.4rem); letter-spacing: -0.01em; line-height: 1.05;
+    text-wrap: balance;
+  }
+  header .sub {
+    margin-top: 8px; color: var(--muted); font-size: 0.8rem;
+    letter-spacing: 0.08em; text-transform: uppercase;
+  }
+  .shelf {
+    display: grid; gap: 28px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    align-items: start;
+  }
+  .book { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  .cover {
+    display: block; width: 100%; aspect-ratio: 0.705 / 1; object-fit: cover;
+    background: var(--line); border-radius: 3px;
+    box-shadow: 0 1px 2px rgba(0,0,0,.12), 0 14px 30px -14px rgba(0,0,0,.45);
+  }
+  .book h2 {
+    margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 1.35rem;
+    line-height: 1.2; text-wrap: balance;
+  }
+  .meta { color: var(--muted); font-size: 0.85rem; margin-top: -8px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn {
+    display: inline-block; border: 1px solid var(--accent);
+    font: inherit; font-weight: 500; font-size: 0.9rem;
+    padding: 9px 16px; border-radius: 6px; text-decoration: none; line-height: 1.2;
+    background: var(--accent); color: var(--accent-ink);
+  }
+  .btn.ghost { background: transparent; color: var(--accent); }
+  .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="author">Semaku</div>
+    <div class="sub">Книги</div>
+  </header>
+
+  <main class="shelf">
+    <article class="book">
+      <img class="cover" src="c_znak_front.jpg" alt="Обложка книги «Незавершённое знакомство»">
+      <h2>Незавершённое знакомство</h2>
+      <div class="meta">PDF · 145 страниц</div>
+      <div class="actions">
+        <a class="btn" href="Semaku_Nezavershennoe_znakomstvo.pdf">Читать</a>
+        <a class="btn ghost" href="Semaku_Nezavershennoe_znakomstvo.pdf" download>Скачать</a>
+      </div>
+    </article>
+
+    <article class="book">
+      <img class="cover" src="c_kv_front.jpg" alt="Обложка книги «Кровавый небожитель»">
+      <h2>Кровавый небожитель</h2>
+      <div class="meta">PDF · 144 страницы</div>
+      <div class="actions">
+        <a class="btn" href="Semaku_Krovavyj_nebozhitel.pdf">Читать</a>
+        <a class="btn ghost" href="Semaku_Krovavyj_nebozhitel.pdf" download>Скачать</a>
+      </div>
+    </article>
+
+    <article class="book">
+      <img class="cover" src="c_ng_front.jpg" alt="Обложка книги «На грани между гением и безумием»">
+      <h2>На грани между гением и безумием</h2>
+      <div class="meta">PDF · 138 страниц</div>
+      <div class="actions">
+        <a class="btn" href="Semaku_Na_grani_mezhdu_geniem_i_bezumiem.pdf">Читать</a>
+        <a class="btn ghost" href="Semaku_Na_grani_mezhdu_geniem_i_bezumiem.pdf" download>Скачать</a>
+      </div>
+    </article>
+  </main>
+</div>
+</body>
+</html>
